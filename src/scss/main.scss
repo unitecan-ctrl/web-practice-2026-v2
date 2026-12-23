@@ -1,16 +1,12 @@
 // базовые подключения
 @import "vars";
-@import "mixins";
-@import "fonts";
 @import "settings";
 
 // подключения компонентов страницы
+@import "./components/layout";
 @import "./components/header";
-
-// тестовые стили, удалите их
-.page__body {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: var(--vh);
-}
+@import "./components/hero";
+@import "./components/facts";
+@import "./components/shelves";
+@import "./components/footer";
+@import "./components/dossier";

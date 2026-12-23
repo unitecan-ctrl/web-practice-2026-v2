@@ -1,12 +1,10 @@
-// если вы хотите использовать sass-переменные - удалите root
-// colors
-:root {
-  // base
-  --font-family: "Open Sans", sans-serif;
-  --content-width: 1170px;
-  --container-offset: 15px;
-  --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
+// переменные проекта
+$cream: #f8e6b6;
+$gold: #d4b77b;
+$muted: #ded2ad;
+$rule: #85734c52;
+$ink: #382615;
+$ink-soft: #694d2b;
 
-  // colors
-  --light-color: #fff;
-}
+$unit: clamp(1px, .138vw, 1.65px);
+$type: 'Courier New', monospace;

@@ -1,7 +1,7 @@
 {
-  "name": "gulp-builder",
-  "version": "3.0.0",
-  "description": "gulp-builder for weblayout",
+  "name": "gravity-falls-archive",
+  "version": "1.0.0",
+  "description": "Фанатская коллекция находок из мира Gravity Falls",
   "main": "gulpfile.js",
   "type": "module",
   "scripts": {

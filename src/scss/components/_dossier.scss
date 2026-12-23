@@ -1,0 +1,225 @@
+// бумажное досье (карточка экспоната)
+.dossier {
+  --ink: #382615;
+  --ink-soft: #694d2b;
+  position: fixed;
+  inset: 0;
+  width: min(840px, calc(100% - 36px));
+  max-height: calc(100dvh - 36px);
+  margin: auto;
+  padding: clamp(20px, 5vw, 44px);
+  border: 1px solid #a88750;
+  border-radius: 3px 7px 5px 2px;
+  color: var(--ink);
+  color-scheme: light;
+  background: url('../img/svg/dust.svg') repeat, radial-gradient(ellipse at 15% 5%, #fbf0ce, transparent 65%), linear-gradient(140deg, #eedeb4, #d9bf87);
+  box-shadow: 0 22px 65px #0009, inset 0 0 42px #8c622846;
+  overflow: auto;
+  overscroll-behavior: contain;
+
+  &[open] {
+    animation: unfold .22s ease-out;
+  }
+
+  &::backdrop {
+    background: #050c09bf;
+    backdrop-filter: blur(3px);
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 9px;
+    border: 1px solid #775a353e;
+    pointer-events: none;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  &[data-decor='decor-smudge']::after {
+    inset: auto 4% 3% auto;
+    width: 135px;
+    height: 100px;
+    background: radial-gradient(ellipse, #98724336, transparent 70%);
+  }
+
+  &[data-decor='decor-corner']::after {
+    inset: auto 0 0 auto;
+    width: 41px;
+    height: 38px;
+    background: linear-gradient(135deg, transparent 50%, #b28c56 51%, #c2a166);
+  }
+
+  &[data-decor^='decor-tape']::after {
+    inset: 9px 19% auto;
+    width: 82px;
+    height: 19px;
+    background: #b794546b;
+    transform: rotate(-4deg);
+  }
+
+  &[data-decor='decor-holes']::after {
+    inset: 32% auto 5px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #9d7b51;
+    box-shadow: 0 20px #9d7b51;
+  }
+
+  &[data-decor='decor-slide']::after {
+    inset: 22px 20% auto;
+    width: 80px;
+    height: 22px;
+    border: 1px dashed #99794b80;
+  }
+
+  &[data-decor='decor-stamp2']::after {
+    inset: 18px 20% auto;
+    width: 72px;
+    height: 28px;
+    border: 2px solid #8b4d3a66;
+    border-radius: 50%;
+    transform: rotate(-8deg);
+  }
+
+  &[data-decor='decor-edge']::after {
+    inset: auto 19px 4%;
+    width: 64px;
+    height: 1px;
+    background: #83613a80;
+    box-shadow: 0 4px #83613a4d;
+    transform: rotate(-6deg);
+  }
+}
+
+.dossier-top,
+.dossier-body {
+  position: relative;
+  z-index: 1;
+}
+
+.dossier-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #775a3563;
+}
+
+.dossier-brand,
+.dossier-cat,
+.dossier-meta dt {
+  color: var(--ink-soft);
+  font: 700 11px / 1.5 var(--type);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.dossier-num {
+  margin-top: 5px;
+  font: 700 clamp(19px, 4vw, 27px) / 1.2 var(--type);
+}
+
+.dossier-close {
+  width: 44px;
+  height: 44px;
+  border: 1px solid #997b4d;
+  border-radius: 3px;
+  color: var(--ink);
+  background: #fff8de40;
+  font: 26px / 1 Georgia, serif;
+  cursor: pointer;
+
+  &:hover {
+    background: #fff8deaa;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #e7bf6c;
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+}
+
+.dossier-body {
+  display: grid;
+  grid-template-columns: minmax(140px, 27%) minmax(0, 1fr);
+  gap: clamp(16px, 4vw, 34px);
+  align-items: start;
+  padding-top: 24px;
+}
+
+.dossier-art {
+  padding: 12px;
+  background: #9b774b17;
+  border: 1px solid #775a355c;
+  box-shadow: inset 0 0 12px #94714630;
+
+  img {
+    width: 100%;
+    height: clamp(100px, 22vw, 150px);
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 3px 2px #40271837);
+  }
+}
+
+.dossier-title {
+  margin: 5px 0 10px;
+  font: 700 clamp(24px, 4.3vw, 36px) / 1.12 Georgia, serif;
+}
+
+.dossier-desc {
+  max-width: 55ch;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.dossier-meta {
+  margin-top: 18px;
+  padding-top: 10px;
+  border-top: 1px solid #775a3554;
+  font-size: 14px;
+
+  dd {
+    margin-top: 4px;
+    font-weight: 600;
+  }
+}
+
+@keyframes unfold {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 515px) {
+  .dossier-body {
+    grid-template-columns: 1fr;
+    padding-top: 16px;
+  }
+
+  .dossier-art {
+    width: min(100%, 160px);
+  }
+
+  .dossier::after {
+    opacity: .6;
+  }
+
+  .dossier [autofocus] {
+    scroll-margin-top: 20px;
+  }
+}

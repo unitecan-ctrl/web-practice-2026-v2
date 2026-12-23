@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 38" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="face" x2="0" y2="1"><stop stop-color="#a36b36"/><stop offset=".12" stop-color="#835127"/><stop offset=".53" stop-color="#754823"/><stop offset=".84" stop-color="#603819"/><stop offset="1" stop-color="#482914"/></linearGradient>
+  <linearGradient id="top" x2="0" y2="1"><stop stop-color="#a47144"/><stop offset="1" stop-color="#c38a50"/></linearGradient>
+  <pattern id="grain" width="151" height="27" patternUnits="userSpaceOnUse">
+   <path fill="none" stroke="#3d200e" stroke-width=".35" opacity=".65" d="M-8 3q28-2 47 0t41 0 65 0l17-1M-8 7q23 2 45-.5t40 .5 35 .3 48-1M-8 14q28-2 52 0t28-1 27 0 60-1M-8 20q32-1 52 .5t36-.4 47 .1l36-.4M-8 24q40-2 68 0t41-.1 59 0M14 10q19-2 38 0-18 1-38 0m78 6q20-3 35-.5-18 2-35 .5"/>
+   <path fill="none" stroke="#e6ab66" stroke-width=".35" opacity=".45" d="M-4 4q52 2 72 0t47 0 45-.4M-5 12q31 1 61-1t59 .1 43 .5M-8 18q30-2 54 0t49-1 67 .3M-8 23q22-2 48-.5t45-.6 79 .7"/>
+  </pattern>
+  <radialGradient id="nail"><stop stop-color="#754c2c"/><stop offset=".5" stop-color="#4f311c"/><stop offset="1" stop-color="#2a1c12"/></radialGradient>
+ </defs>
+ <path d="M1 10 29 1h542l28 9Z" fill="url(#top)" stroke="#c89158" stroke-width=".55"/>
+ <path d="M1 10h598v24q0 3-3 3H4q-3 0-3-3Z" fill="url(#face)" stroke="#8a572d"/>
+ <path d="M2 11h596v24H2Z M6 8l24-6h540l24 6Z" fill="url(#grain)"/>
+ <path d="M4 11h592" fill="none" stroke="#e0a976" opacity=".42"/>
+ <g fill="url(#nail)" stroke="#b47b42" stroke-width=".45"><circle cx="13" cy="23" r="3"/><circle cx="587" cy="23" r="3"/></g>
+</svg>

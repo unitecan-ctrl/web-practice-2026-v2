@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <path id="fir" d="M50 0 60 34 56 34 68 62 61 61 77 90 68 87 86 118 75 115 96 146 83 142 100 166 54 161 54 180 46 180 46 161 0 166 17 142 4 146 25 115 14 118 32 87 23 90 39 61 32 62 44 34 40 34Z"/>
+    <linearGradient id="mist" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#416856" stop-opacity=".46"/><stop offset="1" stop-color="#081710" stop-opacity=".78"/></linearGradient>
+  </defs>
+  <g fill="url(#mist)" opacity=".62">
+    <use href="#fir" transform="translate(-98 36) scale(3.1)"/><use href="#fir" transform="translate(130 128) scale(2.44)"/><use href="#fir" transform="translate(240 236) scale(1.82)"/><use href="#fir" transform="translate(367 289) scale(1.58)"/><use href="#fir" transform="translate(994 263) scale(1.67)"/><use href="#fir" transform="translate(1137 184) scale(2.12)"/><use href="#fir" transform="translate(1250 14) scale(3.15)"/>
+  </g>
+  <g fill="#081710" opacity=".75">
+    <use href="#fir" transform="translate(-135 133) scale(2.62)"/><use href="#fir" transform="translate(48 235) scale(2.02)"/><use href="#fir" transform="translate(206 329) scale(1.45)"/><use href="#fir" transform="translate(1071 336) scale(1.38)"/><use href="#fir" transform="translate(1176 252) scale(1.92)"/><use href="#fir" transform="translate(1312 118) scale(2.65)"/>
+  </g>
+</svg>

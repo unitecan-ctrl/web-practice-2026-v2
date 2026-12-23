@@ -1,0 +1,12 @@
+// общий каркас страницы
+.page {
+  width: min(88%, 1120px);
+  margin-inline: auto;
+  padding: calc(16 * var(--unit)) 0 calc(29 * var(--unit));
+}
+
+@media (max-width: 540px) {
+  .page {
+    width: calc(100% - 28px);
+  }
+}

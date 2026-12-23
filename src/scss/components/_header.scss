@@ -1,1 +1,35 @@
-// ваш код
+// шапка
+.topbar,
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font: 600 clamp(7px, 1vw, 11px) / 1.45 var(--type);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.topbar {
+  padding-bottom: calc(9 * var(--unit));
+  border-bottom: 1px solid var(--rule);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: calc(7 * var(--unit));
+
+  img {
+    width: calc(12 * var(--unit));
+    height: auto;
+  }
+}
+
+@media (max-width: 540px) {
+  .topbar {
+    font-size: 8px;
+    letter-spacing: .11em;
+  }
+}

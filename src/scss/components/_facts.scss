@@ -1,0 +1,115 @@
+// записки из дневника — горизонтальная прокрутка фактов
+.facts {
+  margin: 0 2.8%;
+}
+
+.facts-head {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--unit));
+  margin-inline: calc(7 * var(--unit));
+  color: var(--gold);
+  font: 600 clamp(7px, .97vw, 11px) / 1.4 var(--type);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+
+  h2 {
+    font: inherit;
+  }
+
+  &::before {
+    content: '';
+    height: 1px;
+    flex: 1;
+    background: var(--rule);
+    order: 1;
+  }
+
+  span {
+    order: 2;
+    margin-left: calc(23 * var(--unit));
+  }
+}
+
+.facts-scroll {
+  display: flex;
+  gap: calc(14 * var(--unit));
+  margin-top: calc(12 * var(--unit));
+  padding: calc(12 * var(--unit)) calc(14 * var(--unit));
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: linear-gradient(#122019, #0e1814);
+  box-shadow: inset 0 1px #ffffff0d;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: #b2945e #0e1814;
+
+  &::-webkit-scrollbar {
+    height: 10px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #0e1814;
+    border: 1px solid var(--rule);
+    border-radius: 5px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: linear-gradient(#e7c98a, #a8834a);
+    border-radius: 5px;
+    border: 1px solid #6e5428;
+
+    &:hover {
+      background: linear-gradient(#f6dda0, #bd9455);
+    }
+  }
+
+  &:focus-visible {
+    outline: 2px solid #e7bf6c;
+    outline-offset: 3px;
+  }
+}
+
+.fact {
+  flex: 0 0 min(46%, 380px);
+  scroll-snap-align: start;
+  padding: calc(10 * var(--unit)) calc(12 * var(--unit));
+  border: 1px solid #b2945e;
+  border-radius: 3px;
+  background: linear-gradient(#f6eac3, #e4c992);
+  color: #3b2615;
+  font: 400 clamp(9px, .96vw, 12.5px) / 1.5 Georgia, serif;
+}
+
+.fact-num {
+  display: block;
+  margin-bottom: 4px;
+  font: 700 clamp(8px, .9vw, 11px) / 1 var(--type);
+  letter-spacing: .2em;
+  color: #7c5b2e;
+}
+
+@media (max-width: 540px) {
+  .facts {
+    margin-inline: 0;
+  }
+
+  .facts-head {
+    font-size: 9px;
+
+    span {
+      margin-left: 4px;
+    }
+  }
+
+  .facts-scroll {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .fact {
+    flex-basis: 82%;
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+}
